@@ -4,26 +4,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fazal – Senior Software Engineer & AI Architect</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Instrument+Sans:wght@400;600&family=Instrument+Serif:ital@1&family=Space+Mono:wght@700&display=swap">
+<!--
+  Absolute URLs below must be literal for link-preview crawlers (they don't run JS).
+  Don't edit them by hand: change CONFIG.siteUrl / CONFIG.ogImageVersion in the script
+  at the bottom, then run `node tools/sync-static.mjs` (see tools/README.md).
+-->
+<meta name="description" content="Fazal is a Senior Software Engineer & AI Architect building scalable backends and AI systems with Python, Django, Node.js, RAG and Hugging Face.">
+<link rel="canonical" href="https://fazal-coder.github.io/personal_website/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2340ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a7a" media="(prefers-color-scheme: dark)">
+
+<!-- Open Graph (WhatsApp, LinkedIn, Facebook, Telegram, Slack, Discord, iMessage) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fazal">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Fazal – Senior Software Engineer & AI Architect">
+<meta property="og:description" content="I build scalable backends and AI systems that work in production. Python, Django, Node.js, PostgreSQL, Docker, RAG and Hugging Face.">
+<meta property="og:url" content="https://fazal-coder.github.io/personal_website/">
+<meta property="og:image" content="https://fazal-coder.github.io/personal_website/assets/og-image.png?v=1">
+<meta property="og:image:secure_url" content="https://fazal-coder.github.io/personal_website/assets/og-image.png?v=1">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fazal – Senior Software Engineer & AI Architect. Scalable backends and AI systems that work in production.">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fazal – Senior Software Engineer & AI Architect">
+<meta name="twitter:description" content="I build scalable backends and AI systems that work in production. Python, Django, Node.js, PostgreSQL, Docker, RAG and Hugging Face.">
+<meta name="twitter:image" content="https://fazal-coder.github.io/personal_website/assets/og-image.png?v=1">
+<meta name="twitter:image:alt" content="Fazal – Senior Software Engineer & AI Architect. Scalable backends and AI systems that work in production.">
+
+<!-- Icons -->
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Structured data (generated from CONFIG by tools/sync-static.mjs) -->
+<!-- gen:jsonld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Fazal",
+  "jobTitle": "Senior Software Engineer & AI Architect",
+  "url": "https://fazal-coder.github.io/personal_website/",
+  "image": "https://fazal-coder.github.io/personal_website/assets/og-image.png?v=1",
+  "sameAs": [
+    "https://huggingface.co/Dfazal",
+    "https://github.com/fazal-coder"
+  ],
+  "knowsAbout": [
+    "Python",
+    "Django",
+    "Node.js",
+    "PostgreSQL",
+    "Docker",
+    "Hugging Face",
+    "RAG",
+    "AI/ML",
+    "DevOps",
+    "Cloud"
+  ]
+}
+</script>
+<!-- /gen:jsonld -->
+
+<!-- Self-hosted fonts (latin subset, SIL OFL). Preload the hero + body faces. -->
+<link rel="preload" href="assets/fonts/bowlby-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>
+/* Runs before first paint: mark JS as available, restore the saved theme,
+   and un-hide everything if the main script never finishes booting. */
+(function (r) {
+  r.classList.add("js", "pre");
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") r.setAttribute("data-theme", t); } catch (e) {}
+  setTimeout(function () { if (r.getAttribute("data-boot") !== "ok") r.classList.remove("js", "pre"); }, 3000);
+})(document.documentElement);
+</script>
 <style>
+@font-face{font-family:"Bowlby One";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/bowlby-one-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fonts/instrument-sans-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Space Mono";font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/space-mono-700-latin.woff2) format("woff2")}
+
 :root{
-  --bg:#2340ff; --bg2:#1b33d6; --fg:#fffdf2; --accent:#ffd400; --muted:#c6cffe; --line:rgba(255,253,242,.4);
+  /* --muted lifted from #c6cffe (4.2:1) to #d8deff (4.9:1) to pass WCAG AA on --bg */
+  --bg:#2340ff; --bg2:#1b33d6; --fg:#fffdf2; --accent:#ffd400; --muted:#d8deff; --line:rgba(255,253,242,.4);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a7a;--bg2:#0b1560;--muted:#a9b4f5;--line:rgba(255,253,242,.3)}}
-:root[data-theme="dark"]{--bg:#0f1a7a;--bg2:#0b1560;--muted:#a9b4f5;--line:rgba(255,253,242,.3)}
+:root[data-theme="dark"]{--bg:#0f1a7a;--bg2:#0b1560;--muted:#a9b4f5;--line:rgba(255,253,242,.3);color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4rem);scroll-behavior:smooth;background:var(--bg)}
 *,*::before,*::after{box-sizing:inherit}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 1.05rem/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30;pointer-events:none}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* skip link */
+.skip{position:fixed;left:1rem;top:calc(env(safe-area-inset-top,0px) + .6rem);z-index:100;background:var(--accent);color:var(--bg);font-weight:600;padding:.6rem 1rem;border-radius:6px;text-decoration:none;transform:translateY(-250%);transition:transform .2s}
+.skip:focus{transform:none;outline-color:var(--fg)}
+main:focus{outline:none}
 
 /* progress + nav */
 #bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:40;pointer-events:none}
-nav.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.25rem,4vw,3rem);backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 70%,transparent)}
+nav.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.25rem,4vw,3rem);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 70%,transparent)}
 nav.top .logo{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:1.6rem;text-decoration:none}
 nav.top ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
 nav.top ul a{text-decoration:none;font-weight:600;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 3px no-repeat;transition:background-size .25s;padding-bottom:2px}
@@ -38,14 +132,21 @@ nav.top ul a:hover,nav.top ul a.on{background-size:100% 3px}
   .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
   .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 
-  nav.top ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+  /* only collapse the list when JS can open it again */
+  .js nav.top ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
     padding:.5rem clamp(1.25rem,4vw,3rem) 1.2rem;background:var(--bg);border-bottom:3px solid var(--accent);
+    max-height:calc(100svh - 5rem);overflow-y:auto;
     opacity:0;visibility:hidden;transform:translateY(-8px);
     transition:opacity .25s,transform .25s,visibility .25s}
-  nav.top ul.open{opacity:1;visibility:visible;transform:none}
-  nav.top ul a{display:inline-block;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:2rem;padding:.5rem 0}
+  .js nav.top ul.open{opacity:1;visibility:visible;transform:none}
+  .js nav.top ul a{display:inline-block;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:2rem;padding:.5rem 0}
+  /* without JS: no burger, links wrap under the logo */
+  html:not(.js) .burger{display:none}
+  html:not(.js) nav.top{position:static;flex-wrap:wrap;gap:.5rem 1rem}
+  html:not(.js) nav.top ul{flex-wrap:wrap;gap:.4rem 1rem}
+  html:not(.js) #hero{padding-top:3rem}
 }
-@media (prefers-reduced-motion:reduce){.burger span,nav.top ul{transition:none}}
+@media (prefers-reduced-motion:reduce){.burger span,nav.top ul{transition:none!important}}
 
 section{position:relative;padding:clamp(4rem,10vw,8rem) clamp(1.25rem,4vw,3rem);max-width:1400px;margin:0 auto}
 h2{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.05;margin:0 0 2rem}
@@ -54,7 +155,9 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
 #hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;gap:2rem;padding-top:7rem}
 #net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 main,footer{position:relative;z-index:1}
+main{overflow-x:clip} /* the tilted marquee bleeds past the edges; clip it without making a scroll container */
 .wordmark{display:flex;margin:0;font-size:clamp(3.5rem,19vw,15rem);line-height:1;perspective:900px;font-weight:400;cursor:default;user-select:none}
+.wm-static{line-height:1}
 .ch{display:inline-block;width:.78em;height:1em;line-height:1;text-align:center;transform-origin:50% 50%;transition:transform .18s ease-in;backface-visibility:hidden}
 .ch.out{transform:rotateX(90deg)}
 .v-heavy{font-family:"Bowlby One",Impact,sans-serif}
@@ -62,7 +165,7 @@ main,footer{position:relative;z-index:1}
 .v-mono{font-family:"Space Mono",ui-monospace,Menlo,monospace;font-weight:700}
 .v-outline{font-family:"Bowlby One",Impact,sans-serif;color:transparent;-webkit-text-stroke:.025em var(--fg)}
 .v-block{font-family:"Bowlby One",Impact,sans-serif;background:var(--accent);color:var(--bg)}
-.role{font-family:"Space Mono",ui-monospace,monospace;font-weight:700;font-size:clamp(1.1rem,2.4vw,1.7rem);min-height:1.6em}
+.role{margin:0;font-family:"Space Mono",ui-monospace,monospace;font-weight:700;font-size:clamp(1.1rem,2.4vw,1.7rem);min-height:1.6em}
 .role .caret{display:inline-block;width:.6ch;height:1.1em;background:var(--accent);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .statement{margin:0;max-width:30ch;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.3rem);line-height:1.2;letter-spacing:-.01em}
@@ -70,7 +173,7 @@ main,footer{position:relative;z-index:1}
 .cue i{display:inline-block;width:2px;height:2.2rem;background:var(--accent);transform-origin:top;animation:drip 1.8s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 
-/* hero entrance (the one orchestrated moment) */
+/* hero entrance (the one orchestrated moment) – only when JS runs */
 .pre .wordmark .ch{transform:translateY(40%) rotateX(80deg);opacity:0}
 .wordmark .ch{transition:transform .18s ease-in,opacity .5s}
 .pre .role,.pre .statement,.pre .cue{opacity:0;transform:translateY(14px)}
@@ -80,7 +183,7 @@ main,footer{position:relative;z-index:1}
 /* marquee */
 .marquee{overflow:hidden;background:var(--accent);color:var(--bg);transform:rotate(-1.5deg);margin:2rem -2rem;border-block:3px solid var(--fg)}
 .track{display:flex;width:max-content;animation:slide 28s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
+.marquee:hover .track,.marquee.paused .track{animation-play-state:paused}
 .track span{font-family:"Bowlby One",Impact,sans-serif;font-size:clamp(1.4rem,3.4vw,2.4rem);padding:.7rem 1.6rem;white-space:nowrap}
 .track span+span::before{content:"✦";margin-right:3.2rem;font-family:system-ui}
 @keyframes slide{to{transform:translateX(-50%)}}
@@ -88,14 +191,34 @@ main,footer{position:relative;z-index:1}
 /* about + focus */
 .about p{max-width:60ch;font-size:clamp(1.15rem,2vw,1.4rem);margin:0 0 1rem;color:var(--fg)}
 .about p.m{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1.25rem}
 .card{position:relative;padding:1.6rem;border:2px solid var(--fg);border-radius:6px;background:var(--bg);transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .2s;overflow:hidden}
 .card::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,212,0,.28),transparent 60%);opacity:0;transition:opacity .25s;pointer-events:none}
-.card:hover{box-shadow:8px 8px 0 var(--accent)}
+.card:hover,.card:focus-within{box-shadow:8px 8px 0 var(--accent)}
 .card:hover::after{opacity:1}
 .card h3{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:2rem;margin:0 0 .6rem;line-height:1.1}
 .card p{margin:0;color:var(--muted)}
 .card svg{width:44px;height:44px;margin-bottom:1rem;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* projects */
+.project{display:flex;flex-direction:column;gap:.9rem}
+.project h3{margin:0}
+.project.todo{border-style:dashed}
+.project img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--fg);border-radius:4px}
+.badge{align-self:flex-start;font-family:"Space Mono",ui-monospace,monospace;font-weight:700;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;background:var(--accent);color:var(--bg);padding:.2rem .55rem;border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
+.tags li{font-size:.85rem;font-weight:600;padding:.2rem .75rem;border:1.5px solid var(--line);border-radius:999px}
+.plinks{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:auto!important;padding-top:.4rem}
+.plinks a{color:var(--fg);font-weight:600;text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 2px no-repeat;padding-bottom:2px;transition:background-size .2s,color .2s}
+.plinks a:hover{background-size:100% 100%;color:var(--bg)}
+
+/* experience timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--accent);display:grid;gap:2.2rem;max-width:70ch}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 9px);top:.55rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.timeline h3{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;margin:0 0 .3rem}
+.timeline .when{font-family:"Space Mono",ui-monospace,monospace;font-weight:700;color:var(--accent);margin:0 0 .5rem}
+.timeline p{margin:0;color:var(--muted)}
 
 /* stack */
 .chips{display:flex;flex-wrap:wrap;gap:.7rem}
@@ -114,55 +237,96 @@ main,footer{position:relative;z-index:1}
 @media (max-width:640px){.row{grid-template-columns:1fr}}
 
 /* contact */
-.big{display:inline-block;font-family:"Bowlby One",Impact,sans-serif;font-size:clamp(1.6rem,6.2vw,5rem);line-height:1.05;text-decoration:none;word-break:break-word;background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 8px no-repeat;transition:background-size .3s,color .3s}
-.big:hover{background-size:100% 100%;color:var(--bg)}
-footer{padding:2rem clamp(1.25rem,4vw,3rem) 3rem;max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--muted)}
-footer button{font:inherit;color:var(--fg);background:none;border:2px solid var(--fg);border-radius:999px;padding:.4rem 1rem;cursor:pointer}
-footer button:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.big{display:inline-block;font-family:"Bowlby One",Impact,sans-serif;font-size:clamp(1.6rem,6.2vw,5rem);line-height:1.05;text-decoration:none;overflow-wrap:anywhere;background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 8px no-repeat;transition:background-size .3s,color .3s}
+.big:hover,.big:focus-visible{background-size:100% 100%;color:var(--bg)}
+.big:focus-visible{outline-color:var(--fg)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;font:inherit;font-weight:600;color:var(--fg);background:none;border:2px solid var(--fg);border-radius:999px;padding:.45rem 1.15rem;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.pill:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.pill svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#copyMail{min-width:9.5rem}
+#copyMail.done{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+footer{padding:2rem clamp(1.25rem,4vw,3rem) calc(3rem + env(safe-area-inset-bottom,0px));max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;color:var(--muted)}
+.foot-actions{display:flex;flex-wrap:wrap;gap:.6rem}
 
 /* cursor glow */
 #glow{position:fixed;left:0;top:0;width:360px;height:360px;margin:-180px 0 0 -180px;border-radius:50%;background:radial-gradient(circle,rgba(255,212,0,.16),transparent 65%);pointer-events:none;z-index:0;will-change:transform}
 @media (hover:none){#glow{display:none}}
 
-/* scroll reveal for content blocks (light touch) */
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.rv.in{opacity:1;transform:none}
+/* scroll reveal for content blocks (light touch) – hidden state only when JS runs */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+.js .card.rv.done{transition:transform .15s ease-out,box-shadow .2s}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .ch,.row,.card,.chip,.big,.role,.statement,.cue{transition:none}
+  .ch,.row,.card,.chip,.big,.role,.statement,.cue,.pill,.plinks a,.skip{transition:none!important}
   .track,.cue i,.caret{animation:none}
-  .rv{opacity:1;transform:none}.pre .wordmark .ch,.pre .role,.pre .statement,.pre .cue{opacity:1;transform:none}
+  .js .rv{opacity:1;transform:none}.pre .wordmark .ch,.pre .role,.pre .statement,.pre .cue{opacity:1;transform:none}
   #glow{display:none}
 }
+
+/* print: plain, ink-friendly, no decoration */
+@media print{
+  :root{--bg:#fff;--bg2:#fff;--fg:#111;--muted:#333;--accent:#2340ff;--line:#bbb;padding:0}
+  html,body{background:#fff!important;color:#111}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  /* print the full role list instead of the typing line */
+  #roleType{display:none}
+  #roleText{position:static!important;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}
+  body::before,#bar,#net,#glow,nav.top,.marquee,.cue,.skip,.actions button,.foot-actions,.caret{display:none!important}
+  section{padding:1.2rem 0;max-width:none}
+  #hero{min-height:0;padding-top:0;gap:.8rem}
+  .wordmark{font-size:60pt}
+  .v-block{background:none;color:#111}
+  .v-outline{-webkit-text-stroke-color:#111}
+  .js .rv,.pre .wordmark .ch,.pre .role,.pre .statement,.pre .cue{opacity:1!important;transform:none!important}
+  h2{font-size:22pt;margin-bottom:.8rem;break-after:avoid}
+  .card,.row,.timeline li{break-inside:avoid}
+  .card{box-shadow:none!important;transform:none!important}
+  .card::after{display:none}
+  .card svg{stroke:#111}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .big{background:none;text-decoration:underline;font-size:20pt}
+  a.row[href^="http"]::after{content:attr(href);grid-column:-2/-1;font-size:.85em;color:#333;word-break:break-all}
+  .plinks a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;word-break:break-all}
+  .plinks a{background:none;text-decoration:underline}
+  footer{padding:1rem 0;color:#333}
+}
 </style>
+<noscript><style>.rv,.role,.statement,.cue{opacity:1!important;transform:none!important}</style></noscript>
 </head>
-<body class="pre">
-<div id="bar"></div>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div id="bar" aria-hidden="true"></div>
 <canvas id="net" aria-hidden="true"></canvas>
 <div id="glow" aria-hidden="true"></div>
 
 <nav class="top" aria-label="Main">
   <a class="logo" href="#hero">Fazal</a>
-  <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
     <span></span><span></span><span></span>
   </button>
   <ul id="menu">
     <li><a href="#about">About</a></li>
     <li><a href="#work">Work</a></li>
+    <li hidden><a href="#projects">Projects</a></li>
+    <li hidden><a href="#experience">Experience</a></li>
     <li><a href="#stack">Stack</a></li>
+    <li><a href="#links">Find me</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
-<main>
-  <section id="hero">
-    <h1 class="wordmark" id="wordmark" aria-label="Fazal"></h1>
-    <div class="role" id="role" aria-live="off"></div>
+<main id="main" tabindex="-1">
+  <section id="hero" aria-label="Introduction">
+    <h1 class="wordmark" id="wordmark"><span class="sr-only">Fazal</span><span class="wm-static v-heavy" aria-hidden="true">Fazal</span></h1>
+    <p class="role" id="role"><!-- gen:roles --><span class="sr-only" id="roleText">Senior Software Engineer, AI Architect, Backend Developer, RAG Systems Builder</span><span id="roleType" aria-hidden="true">Senior Software Engineer · AI Architect · Backend Developer · RAG Systems Builder</span><!-- /gen:roles --></p>
     <p class="statement">I build scalable backends and AI systems that work in production.</p>
-    <a class="cue" href="#about"><i></i>See what I do</a>
+    <a class="cue" href="#about"><i aria-hidden="true"></i>See what I do</a>
   </section>
 
-  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+  <div class="marquee" aria-hidden="true"><div class="track" id="track"><!-- gen:track --><span>Python</span><span>Django</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Hugging Face</span><span>RAG</span><span>AI/ML</span><span>DevOps</span><span>Cloud</span><span>Python</span><span>Django</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Hugging Face</span><span>RAG</span><span>AI/ML</span><span>DevOps</span><span>Cloud</span><span>Python</span><span>Django</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Hugging Face</span><span>RAG</span><span>AI/ML</span><span>DevOps</span><span>Cloud</span><span>Python</span><span>Django</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Hugging Face</span><span>RAG</span><span>AI/ML</span><span>DevOps</span><span>Cloud</span><!-- /gen:track --></div></div>
 
   <section id="about" class="about">
     <h2 class="rv">About</h2>
@@ -174,198 +338,538 @@ footer button:hover{background:var(--accent);color:var(--bg);border-color:var(--
     <h2 class="rv">What I do</h2>
     <div class="grid">
       <article class="card rv">
-        <svg viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="12" rx="2"/><rect x="6" y="28" width="36" height="12" rx="2"/><path d="M12 14h.01M12 34h.01M20 14h14M20 34h14"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="8" width="36" height="12" rx="2"/><rect x="6" y="28" width="36" height="12" rx="2"/><path d="M12 14h.01M12 34h.01M20 14h14M20 34h14"/></svg>
         <h3>Backend development</h3><p>APIs and services in Python, Django, and Node.js, backed by PostgreSQL.</p>
       </article>
       <article class="card rv">
-        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="6"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="10" r="3"/><circle cx="8" cy="38" r="3"/><circle cx="40" cy="38" r="3"/><path d="M10 12l9 8M38 12l-9 8M10 36l9-8M38 36l-9-8"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="6"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="10" r="3"/><circle cx="8" cy="38" r="3"/><circle cx="40" cy="38" r="3"/><path d="M10 12l9 8M38 12l-9 8M10 36l9-8M38 36l-9-8"/></svg>
         <h3>AI/ML and RAG</h3><p>Retrieval-augmented systems and models built with Hugging Face technologies.</p>
       </article>
       <article class="card rv">
-        <svg viewBox="0 0 48 48"><path d="M6 28h28l-4 10H10zM14 28V18h8v10M22 28V12h8v16"/><path d="M4 42c6-3 10 3 16 0s10 3 16 0 6 0 8-1"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 28h28l-4 10H10zM14 28V18h8v10M22 28V12h8v16"/><path d="M4 42c6-3 10 3 16 0s10 3 16 0 6 0 8-1"/></svg>
         <h3>DevOps with Docker</h3><p>Containerised builds and deployments that behave the same everywhere.</p>
       </article>
       <article class="card rv">
-        <svg viewBox="0 0 48 48"><path d="M14 36a9 9 0 010-18 12 12 0 0123-3 9 9 0 01-2 21z"/><path d="M20 28l4-4 4 4M24 24v10"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M14 36a9 9 0 010-18 12 12 0 0123-3 9 9 0 01-2 21z"/><path d="M20 28l4-4 4 4M24 24v10"/></svg>
         <h3>Cloud infrastructure</h3><p>Scalable, maintainable infrastructure to run applications reliably.</p>
       </article>
     </div>
   </section>
 
+  <!-- Rendered from CONFIG.projects; stays hidden while that list is empty. -->
+  <section id="projects" hidden>
+    <h2 class="rv">Projects</h2>
+    <div class="grid" id="projectGrid"></div>
+  </section>
+
+  <!-- Rendered from CONFIG.experience; stays hidden while that list is empty. -->
+  <section id="experience" hidden>
+    <h2 class="rv">Experience</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
   <section id="stack">
     <h2 class="rv">Stack</h2>
-    <div class="chips rv" id="chips"></div>
+    <div class="chips rv" id="chips"><!-- gen:stack --><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Hugging Face</span><span class="chip">RAG</span><span class="chip">AI/ML</span><span class="chip">DevOps</span><span class="chip">Cloud</span><!-- /gen:stack --></div>
   </section>
 
   <section id="links">
     <h2 class="rv">Find me</h2>
-    <nav class="links rv" aria-label="Links" id="linkList"></nav>
+    <nav class="links rv" aria-label="Profiles" id="linkList"><!-- gen:links --><a class="row" href="https://huggingface.co/Dfazal" target="_blank" rel="noopener noreferrer"><span class="t">Hugging Face<span class="sr-only"> (opens in a new tab)</span></span><span class="d">My models and experiments.</span></a><a class="row" href="https://github.com/fazal-coder" target="_blank" rel="noopener noreferrer"><span class="t">GitHub<span class="sr-only"> (opens in a new tab)</span></span><span class="d">My repositories and open-source work.</span></a><a class="row" href="mailto:fazaldkhan315@gmail.com"><span class="t">Email</span><span class="d">Open to projects and collaboration.</span></a><!-- /gen:links --></nav>
   </section>
 
   <section id="contact">
     <h2 class="rv">Let’s work together</h2>
-    <a class="big rv" id="mail" href="mailto:fazaldkhan315@gmail.com">fazaldkhan315@gmail.com</a>
+    <!-- gen:email --><a class="big rv" id="mail" href="mailto:fazaldkhan315@gmail.com">fazaldkhan315<wbr>@gmail.com</a><!-- /gen:email -->
+    <div class="actions rv">
+      <button class="pill" id="copyMail" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg><span>Copy email</span></button>
+      <a class="pill" id="cv" href="#" download hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download CV</span></a>
+      <span class="sr-only" role="status" id="copyStatus"></span>
+    </div>
   </section>
 </main>
 
 <footer>
-  <span>Fazal · Senior Software Engineer &amp; AI Architect</span>
-  <button id="theme" type="button">Switch theme</button>
+  <span>© <span id="year">2026</span> Fazal · Senior Software Engineer &amp; AI Architect</span>
+  <span class="foot-actions">
+    <a class="pill" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <button class="pill" id="theme" type="button" hidden>Switch theme</button>
+  </span>
 </footer>
 
 <script>
+(() => {
+"use strict";
+
+/* ==========================================================================
+   CONFIG – the single place for site content that repeats or is generated.
+   After editing, run `node tools/sync-static.mjs` to refresh the static HTML
+   copies (for crawlers/no-JS) and the <head> URLs. The page itself renders
+   from CONFIG at runtime, so it is correct even if you forget.
+   Keep this a plain object literal (the sync script parses it).
+   ========================================================================== */
+/* CONFIG:start */
 const CONFIG = {
   name: "Fazal",
+  jobTitle: "Senior Software Engineer & AI Architect",
+  // Live address of the site (trailing slash). Used for canonical/og:url/og:image.
+  siteUrl: "https://fazal-coder.github.io/personal_website/",
+  // Bump after regenerating assets/og-image.png so platforms re-fetch it.
+  ogImageVersion: 1,
   roles: ["Senior Software Engineer", "AI Architect", "Backend Developer", "RAG Systems Builder"],
-  stack: ["Python","Django","Node.js","PostgreSQL","Docker","Hugging Face","RAG","AI/ML","DevOps","Cloud"],
+  stack: ["Python", "Django", "Node.js", "PostgreSQL", "Docker", "Hugging Face", "RAG", "AI/ML", "DevOps", "Cloud"],
+  email: "fazaldkhan315@gmail.com",
+  emailNote: "Open to projects and collaboration.",
+  // Profile links ("Find me"). These also feed JSON-LD sameAs. The email row is added automatically.
   links: [
     { title: "Hugging Face", desc: "My models and experiments.", href: "https://huggingface.co/Dfazal" },
-    { title: "GitHub", desc: "My repositories and open-source work.", href: "https://github.com/fazal-coder" },
-    { title: "Email", desc: "Open to projects and collaboration.", href: "mailto:fazaldkhan315@gmail.com" }
-  ]
+    { title: "GitHub", desc: "My repositories and open-source work.", href: "https://github.com/fazal-coder" }
+  ],
+  // Projects: { title, desc, tags: [], live: "https://…", repo: "https://…", image: "assets/…", imageAlt: "…" }
+  // Remove `todo: true` once an entry is real. An empty list hides the section.
+  projects: [
+    { todo: true, title: "TODO: Project one", desc: "TODO: one or two sentences on what it does and the problem it solves.", tags: ["TODO"], live: "", repo: "", image: "" },
+    { todo: true, title: "TODO: Project two", desc: "TODO: one or two sentences on what it does and the problem it solves.", tags: ["TODO"], live: "", repo: "", image: "" },
+    { todo: true, title: "TODO: Project three", desc: "TODO: one or two sentences on what it does and the problem it solves.", tags: ["TODO"], live: "", repo: "", image: "" }
+  ],
+  // Experience: { role, org, period, summary }. Empty list = section hidden.
+  experience: [],
+  // Path or URL of your CV, e.g. "assets/Fazal-CV.pdf". Empty string = button hidden.
+  cv: ""
 };
-const VARIANTS = ["v-heavy","v-serif","v-mono","v-outline","v-block"];
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const $ = id => document.getElementById(id);
+/* CONFIG:end */
 
-/* wordmark: letters flip between typographic styles */
-function createLetter(char, i){
-  const el = document.createElement("span");
-  el.className = "ch"; el.setAttribute("aria-hidden","true"); el.textContent = char;
+const VARIANTS = ["v-heavy", "v-serif", "v-mono", "v-outline", "v-block"];
+const root = document.documentElement;
+const $ = id => document.getElementById(id);
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+/* ---------- small DOM helpers ---------- */
+
+/** h("a", {class:"x", href:"…", text:"…"}, child, [children]) – safe element builder. */
+function h(tag, props = {}, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k === "text") el.textContent = v;
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  el.append(...kids.flat().filter(k => k != null));
+  return el;
+}
+const isExternal = href => /^https?:\/\//i.test(href);
+const linkProps = href => isExternal(href) ? { href, target: "_blank", rel: "noopener noreferrer" } : { href };
+const newTabHint = () => h("span", { class: "sr-only", text: " (opens in a new tab)" });
+
+/* ---------- one shared requestAnimationFrame loop ----------
+   Tasks return false to unsubscribe. The loop sleeps when there is nothing
+   to do and is paused while the tab is hidden. */
+const Loop = (() => {
+  const tasks = new Set();
+  let raf = 0;
+  const frame = t => {
+    raf = 0;
+    for (const fn of tasks) if (fn(t) === false) tasks.delete(fn);
+    schedule();
+  };
+  const schedule = () => { if (!raf && tasks.size && !document.hidden) raf = requestAnimationFrame(frame); };
+  return {
+    add(fn) { tasks.add(fn); schedule(); },
+    pause() { cancelAnimationFrame(raf); raf = 0; },
+    resume: schedule
+  };
+})();
+
+/** A setTimeout chain that can be paused. `step` returns the next delay in ms (or null to end). */
+function timerLoop(step, firstDelay) {
+  let id = 0, on = false, started = false;
+  const run = () => { const d = step(); id = on && d != null ? setTimeout(run, d) : 0; };
+  return {
+    start() { if (on) return; on = true; id = setTimeout(run, started ? 300 : firstDelay); started = true; },
+    stop() { on = false; clearTimeout(id); id = 0; }
+  };
+}
+
+/* Hero timers (letter flips + typing) only run while the hero is on screen and the tab is visible. */
+const heroTimers = [];
+let heroInView = true;
+function syncHeroTimers() {
+  const active = heroInView && !document.hidden;
+  heroTimers.forEach(t => (active ? t.start() : t.stop()));
+}
+
+/* ---------- theme (light/dark) ---------- */
+const Theme = (() => {
+  const KEY = "theme";
+  const system = matchMedia("(prefers-color-scheme: dark)");
+  const btn = $("theme");
+  const metas = [...document.querySelectorAll('meta[name="theme-color"]')];
+  const listeners = [];
+  const current = () => root.dataset.theme || (system.matches ? "dark" : "light");
+
+  const BG = { light: "#2340ff", dark: "#0f1a7a" }; // keep in sync with --bg in the CSS
+
+  function apply() {
+    // known values instead of getComputedStyle: no forced style recalc during boot
+    metas.forEach(m => m.setAttribute("content", BG[current()])); // browser UI follows the page
+    btn.textContent = current() === "dark" ? "Switch to light theme" : "Switch to dark theme";
+    listeners.forEach(fn => fn());
+  }
+  function toggle() {
+    const next = current() === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem(KEY, next); } catch (e) { /* storage blocked: still works for this visit */ }
+    apply();
+  }
+  function init() {
+    btn.hidden = false;
+    btn.addEventListener("click", toggle);
+    system.addEventListener("change", () => { if (!root.dataset.theme) apply(); }); // only when no saved choice
+    apply();
+  }
+  return { init, onChange: fn => listeners.push(fn) };
+})();
+
+/* ---------- hero: wordmark letters flip between typographic styles ---------- */
+function createLetter(char, i) {
+  const el = h("span", { class: "ch " + VARIANTS[i % VARIANTS.length], "aria-hidden": "true", text: char });
   let s = i % VARIANTS.length, busy = false;
-  el.classList.add(VARIANTS[s]);
-  el.style.transitionDelay = (i*90)+"ms,"+(i*90)+"ms";
+  el.style.transitionDelay = i * 90 + "ms," + i * 90 + "ms"; // entrance stagger
   const flip = () => {
     if (busy) return; busy = true;
     el.style.transitionDelay = "0ms";
     el.classList.add("out");
     setTimeout(() => {
-      el.classList.remove(VARIANTS[s]); s = (s+1) % VARIANTS.length; el.classList.add(VARIANTS[s]);
+      el.classList.replace(VARIANTS[s], VARIANTS[s = (s + 1) % VARIANTS.length]);
       el.classList.remove("out");
-      setTimeout(() => busy = false, 200);
+      setTimeout(() => (busy = false), 200);
     }, 180);
   };
   return { el, flip };
 }
-[...CONFIG.name].forEach((c,i)=>{
-  const { el, flip } = createLetter(c,i);
-  $("wordmark").appendChild(el);
-  if (reduce) return;
-  el.addEventListener("pointerenter", flip);
-  el.addEventListener("click", flip);
-  setTimeout(()=>{ flip(); setInterval(flip, 3200); }, 1800 + i*260);
-});
-requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove("pre")));
 
-/* typing role line */
-(function(){
-  const out = $("role"); let r = 0, c = 0, del = false;
-  if (reduce){ out.textContent = CONFIG.roles.join(" · "); return; }
-  out.innerHTML = '<span id="tx"></span><span class="caret"></span>';
-  const tx = $("tx");
-  (function tick(){
+function initWordmark() {
+  const wm = $("wordmark");
+  const letters = [...CONFIG.name].map(createLetter);
+  wm.querySelector(".wm-static")?.remove();
+  wm.append(...letters.map(l => l.el));
+  if (reduceMotion || !letters.length) return;
+  letters.forEach(({ el, flip }) => { el.addEventListener("pointerenter", flip); el.addEventListener("click", flip); });
+  // One timer walks the letters: each flips every PERIOD ms, STAGGER ms after the previous one.
+  const STAGGER = 260, PERIOD = 3200;
+  let k = 0;
+  heroTimers.push(timerLoop(() => {
+    letters[k].flip();
+    k = (k + 1) % letters.length;
+    return k === 0 ? Math.max(STAGGER, PERIOD - (letters.length - 1) * STAGGER) : STAGGER;
+  }, 1800));
+}
+
+/* ---------- hero: typing role line ---------- */
+function initRole() {
+  const sr = $("roleText"), out = $("roleType");
+  sr.textContent = CONFIG.roles.join(", ");          // what screen readers hear
+  if (reduceMotion) { out.textContent = CONFIG.roles.join(" · "); return; }
+  const tx = h("span");
+  out.replaceChildren(tx, h("span", { class: "caret" }));
+  let r = 0, c = 0, del = false;
+  heroTimers.push(timerLoop(() => {
     const w = CONFIG.roles[r];
     tx.textContent = w.slice(0, c);
-    if (!del && c === w.length){ del = true; return setTimeout(tick, 1600); }
-    if (del && c === 0){ del = false; r = (r+1) % CONFIG.roles.length; }
+    if (!del && c === w.length) { del = true; return 1600; }
+    if (del && c === 0) { del = false; r = (r + 1) % CONFIG.roles.length; }
     c += del ? -1 : 1;
-    setTimeout(tick, del ? 35 : 70);
-  })();
-})();
+    return del ? 35 : 70;
+  }, 0));
+}
 
-/* marquee + chips + links */
-const items = CONFIG.stack.map(s => `<span>${s}</span>`).join("");
-$("track").innerHTML = items + items + items + items;
-CONFIG.stack.forEach(s => { const d = document.createElement("span"); d.className = "chip"; d.textContent = s; $("chips").appendChild(d); });
-CONFIG.links.forEach(({title,desc,href}) => {
-  const a = document.createElement("a"); a.className = "row"; a.href = href;
-  if (!href.startsWith("mailto:")){ a.target = "_blank"; a.rel = "noopener"; }
-  a.innerHTML = '<span class="t"></span><span class="d"></span>';
-  a.firstChild.textContent = title; a.lastChild.textContent = desc;
-  $("linkList").appendChild(a);
-});
+/* ---------- content rendered from CONFIG ---------- */
+function linkRow(title, desc, href) {
+  const ext = isExternal(href);
+  return h("a", { class: "row", ...linkProps(href) },
+    h("span", { class: "t" }, title, ext ? newTabHint() : null),
+    h("span", { class: "d", text: desc }));
+}
 
-/* scroll: progress bar, reveal, active nav */
-const bar = $("bar");
-const onScroll = () => {
-  const h = document.documentElement.scrollHeight - innerHeight;
-  bar.style.transform = "scaleX(" + (h > 0 ? scrollY / h : 0) + ")";
-};
-addEventListener("scroll", onScroll, { passive:true }); onScroll();
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold:.15 });
-document.querySelectorAll(".rv").forEach((el,i) => { el.style.transitionDelay = (i%4)*70+"ms"; io.observe(el); });
-const links = [...document.querySelectorAll("nav.top ul a")];
-const so = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#"+e.target.id));
-}), { rootMargin:"-45% 0px -50% 0px" });
-["about","work","stack","contact"].forEach(id => so.observe($(id)));
+function showSection(id) {
+  $(id).hidden = false;
+  const li = document.querySelector(`#menu a[href="#${id}"]`)?.parentElement;
+  if (li) li.hidden = false;
+}
 
-/* card tilt + spotlight */
-if (!reduce) document.querySelectorAll(".card").forEach(c => {
-  c.addEventListener("pointermove", e => {
-    const r = c.getBoundingClientRect(), x = (e.clientX-r.left)/r.width, y = (e.clientY-r.top)/r.height;
-    c.style.setProperty("--mx", x*100+"%"); c.style.setProperty("--my", y*100+"%");
-    c.style.transform = `perspective(700px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg) translateY(-4px)`;
+function renderContent() {
+  // marquee (decorative, repeated so the loop is seamless) + chips
+  const words = () => CONFIG.stack.map(s => h("span", { text: s }));
+  $("track").replaceChildren(...words(), ...words(), ...words(), ...words());
+  $("chips").replaceChildren(...CONFIG.stack.map(s => h("span", { class: "chip", text: s })));
+
+  // links + email
+  const mailto = "mailto:" + CONFIG.email;
+  $("linkList").replaceChildren(
+    ...CONFIG.links.map(l => linkRow(l.title, l.desc, l.href)),
+    linkRow("Email", CONFIG.emailNote, mailto));
+  const mail = $("mail");
+  mail.href = mailto;
+  const at = CONFIG.email.indexOf("@");                 // allow a line break only before "@"
+  mail.replaceChildren(CONFIG.email.slice(0, at), h("wbr"), CONFIG.email.slice(at));
+
+  // projects
+  if (CONFIG.projects?.length) {
+    $("projectGrid").replaceChildren(...CONFIG.projects.map(p => {
+      const links = [];
+      if (p.live) links.push(h("a", linkProps(p.live), "Live site", h("span", { class: "sr-only", text: ": " + p.title }), newTabHint()));
+      if (p.repo) links.push(h("a", linkProps(p.repo), "Source code", h("span", { class: "sr-only", text: ": " + p.title }), newTabHint()));
+      return h("article", { class: "card project rv" + (p.todo ? " todo" : "") },
+        p.image ? h("img", { src: p.image, alt: p.imageAlt || "", width: 640, height: 360, loading: "lazy", decoding: "async" }) : null,
+        p.todo ? h("span", { class: "badge", text: "Placeholder" }) : null,
+        h("h3", { text: p.title }),
+        h("p", { text: p.desc }),
+        p.tags?.length ? h("ul", { class: "tags", "aria-label": "Technologies" }, p.tags.map(t => h("li", { text: t }))) : null,
+        links.length ? h("p", { class: "plinks" }, links) : null);
+    }));
+    showSection("projects");
+  }
+
+  // experience timeline
+  if (CONFIG.experience?.length) {
+    $("timeline").replaceChildren(...CONFIG.experience.map(x => h("li", { class: "rv" },
+      h("h3", { text: [x.role, x.org].filter(Boolean).join(" · ") }),
+      x.period ? h("p", { class: "when", text: x.period }) : null,
+      x.summary ? h("p", { text: x.summary }) : null)));
+    showSection("experience");
+  }
+
+  // CV button
+  if (CONFIG.cv) {
+    const cv = $("cv");
+    cv.href = CONFIG.cv;
+    if (/\.pdf$/i.test(CONFIG.cv)) cv.lastElementChild.textContent = "Download CV (PDF)";
+    cv.hidden = false;
+  }
+
+  $("year").textContent = new Date().getFullYear();
+}
+
+/* ---------- copy email ---------- */
+function legacyCopy(text) {
+  const ta = h("textarea", { readonly: true, "aria-hidden": "true" });
+  ta.value = text;
+  ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;pointer-events:none";
+  document.body.append(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+  ta.remove();
+  return ok;
+}
+
+function initCopy() {
+  const btn = $("copyMail"), label = btn.lastElementChild, status = $("copyStatus");
+  let reset = 0;
+  btn.hidden = false;
+  btn.addEventListener("click", async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(CONFIG.email); ok = true; }
+    catch (e) { ok = legacyCopy(CONFIG.email); btn.focus(); }
+    label.textContent = ok ? "Copied!" : "Copy failed";
+    btn.classList.toggle("done", ok);
+    status.textContent = ok ? "Email address copied to clipboard." : "Could not copy. The email address is " + CONFIG.email + ".";
+    clearTimeout(reset);
+    reset = setTimeout(() => { label.textContent = "Copy email"; btn.classList.remove("done"); status.textContent = ""; }, 2200);
   });
-  c.addEventListener("pointerleave", () => c.style.transform = "");
-});
+}
 
-/* cursor glow */
-const glow = $("glow"); let gx = innerWidth/2, gy = innerHeight/2, tx = gx, ty = gy;
-addEventListener("pointermove", e => { tx = e.clientX; ty = e.clientY; }, { passive:true });
-(function g(){ gx += (tx-gx)*.12; gy += (ty-gy)*.12; glow.style.transform = `translate(${gx}px,${gy}px)`; requestAnimationFrame(g); })();
+/* ---------- scroll: progress bar, reveal, active nav link ---------- */
+function initScroll() {
+  const bar = $("bar");
+  const navLinks = [...document.querySelectorAll('#menu a[href^="#"]')];
+  const targets = navLinks.map(a => [a, $(a.hash.slice(1))]);
 
-/* network canvas: nodes link up and reach toward the pointer */
-(function(){
-  const cv = $("net"), ctx = cv.getContext("2d"); if (reduce) { cv.remove(); return; }
-  let W, H, pts = [], mx = -999, my = -999, dpr = Math.min(devicePixelRatio || 1, 2);
-  const size = () => {
-    W = cv.width = innerWidth*dpr; H = cv.height = innerHeight*dpr;
-    const n = Math.round(Math.min(70, innerWidth/18));
-    pts = Array.from({length:n}, () => ({ x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.35*dpr, vy:(Math.random()-.5)*.35*dpr }));
+  function update() {
+    // all layout reads happen before the style writes below (avoids forced reflow)
+    const doc = document.documentElement, max = doc.scrollHeight - innerHeight;
+    // active link = last visible section whose top has passed 40% of the viewport;
+    // at the very bottom, the last section wins (short final sections never reach the line).
+    let active = null;
+    const visible = targets.filter(([, s]) => s && !s.hidden);
+    for (const [a, s] of visible) if (s.getBoundingClientRect().top <= innerHeight * 0.4) active = a;
+    if (max > 0 && scrollY >= max - 2 && visible.length) active = visible[visible.length - 1][0];
+    bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, scrollY / max) : 0) + ")";
+    navLinks.forEach(a => {
+      a.classList.toggle("on", a === active);
+      if (a === active) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  let queued = false;
+  const onScroll = () => { if (!queued) { queued = true; Loop.add(() => { queued = false; update(); return false; }); } };
+  addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("resize", onScroll, { passive: true });
+  onScroll(); // first run in the next frame, after the browser has laid the page out
+
+  // reveal content blocks once
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    el.classList.add("in");
+    io.unobserve(el);
+    setTimeout(() => { el.style.transitionDelay = ""; el.classList.add("done"); }, 1100); // restore snappy hover transitions
+  }), { threshold: 0.15 });
+  document.querySelectorAll(".rv").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
+
+  // pause hero timers offscreen, pause the marquee offscreen
+  new IntersectionObserver(([e]) => { heroInView = e.isIntersecting; syncHeroTimers(); }).observe($("hero"));
+  const marquee = document.querySelector(".marquee");
+  new IntersectionObserver(([e]) => marquee.classList.toggle("paused", !e.isIntersecting)).observe(marquee);
+}
+
+/* ---------- card tilt + spotlight (mouse only) ---------- */
+function initTilt() {
+  if (reduceMotion) return;
+  document.querySelectorAll(".card").forEach(c => {
+    c.addEventListener("pointermove", e => {
+      if (e.pointerType !== "mouse") return;
+      const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      c.style.setProperty("--mx", x * 100 + "%"); c.style.setProperty("--my", y * 100 + "%");
+      c.style.transform = `perspective(700px) rotateY(${(x - .5) * 10}deg) rotateX(${(.5 - y) * 10}deg) translateY(-4px)`;
+    });
+    c.addEventListener("pointerleave", () => (c.style.transform = ""));
+  });
+}
+
+/* ---------- cursor glow: eases toward the pointer, sleeps when it arrives ---------- */
+function initGlow() {
+  const glow = $("glow");
+  if (reduceMotion || !finePointer) { glow.remove(); return; }
+  let gx = innerWidth / 2, gy = innerHeight / 2, tx = gx, ty = gy, running = false;
+  const place = () => (glow.style.transform = `translate3d(${gx}px,${gy}px,0)`);
+  const step = () => {
+    gx += (tx - gx) * 0.12; gy += (ty - gy) * 0.12; place();
+    if (Math.abs(tx - gx) < 0.5 && Math.abs(ty - gy) < 0.5) { running = false; return false; }
   };
-  size(); addEventListener("resize", size);
-  addEventListener("pointermove", e => { mx = e.clientX*dpr; my = e.clientY*dpr; }, { passive:true });
-  const col = () => getComputedStyle(document.documentElement).getPropertyValue("--fg").trim() || "#fffdf2";
-  let fg = col();
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => setTimeout(()=>fg = col(), 50));
-  window.__recolor = () => fg = col();
-  (function draw(){
-    ctx.clearRect(0,0,W,H); ctx.fillStyle = fg; ctx.strokeStyle = fg;
-    const D = 150*dpr;
-    for (const p of pts){
+  addEventListener("pointermove", e => {
+    tx = e.clientX; ty = e.clientY;
+    if (!running) { running = true; Loop.add(step); }
+  }, { passive: true });
+  place();
+}
+
+/* ---------- network canvas: nodes link up and reach toward the pointer ---------- */
+function initNetwork() {
+  const cv = $("net");
+  if (reduceMotion) { cv.remove(); return; }
+  const ctx = cv.getContext("2d");
+  if (!ctx) return;
+  let W = 0, H = 0, cssW = 0, cssH = 0, dpr = 1, pts = [], mx = -1e4, my = -1e4, fg = "#fffdf2", accent = "#ffd400";
+
+  const readColors = () => {
+    const cs = getComputedStyle(root);
+    fg = cs.getPropertyValue("--fg").trim() || fg;
+    accent = cs.getPropertyValue("--accent").trim() || accent;
+  };
+  Theme.onChange(readColors);
+  readColors();
+
+  // Rebuild particles only when the width (or pixel ratio) changes. A height-only
+  // change – e.g. the mobile address bar showing/hiding – just rescales y.
+  function resize() {
+    const nd = Math.min(devicePixelRatio || 1, 2), w = innerWidth, ht = innerHeight;
+    if (w !== cssW || nd !== dpr) {
+      dpr = nd; cssW = w; cssH = ht;
+      W = cv.width = Math.round(w * dpr); H = cv.height = Math.round(ht * dpr);
+      const n = Math.round(Math.min(70, w / 18));
+      pts = Array.from({ length: n }, () => ({
+        x: Math.random() * W, y: Math.random() * H,
+        vx: (Math.random() - .5) * .35 * dpr, vy: (Math.random() - .5) * .35 * dpr
+      }));
+    } else if (ht !== cssH) {
+      const k = ht / cssH;
+      pts.forEach(p => (p.y *= k));
+      cssH = ht; H = cv.height = Math.round(ht * dpr);
+    }
+  }
+  let rt = 0;
+  addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(resize, 150); });
+  addEventListener("pointermove", e => { mx = e.clientX * dpr; my = e.clientY * dpr; }, { passive: true });
+  document.addEventListener("pointerleave", () => { mx = my = -1e4; });
+  resize();
+
+  Loop.add(function draw() {
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = fg;
+    const D = 150 * dpr, DM = D * 1.6;
+    ctx.globalAlpha = .35;
+    for (const p of pts) {
       p.x += p.vx; p.y += p.vy;
-      if (p.x<0||p.x>W) p.vx*=-1; if (p.y<0||p.y>H) p.vy*=-1;
-      ctx.globalAlpha = .35; ctx.beginPath(); ctx.arc(p.x,p.y,2*dpr,0,6.283); ctx.fill();
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      ctx.beginPath(); ctx.arc(p.x, p.y, 2 * dpr, 0, 6.283); ctx.fill();
     }
-    for (let i=0;i<pts.length;i++){
-      for (let j=i+1;j<pts.length;j++){
-        const dx = pts[i].x-pts[j].x, dy = pts[i].y-pts[j].y, d = Math.hypot(dx,dy);
-        if (d<D){ ctx.globalAlpha = (1-d/D)*.22; ctx.lineWidth = dpr; ctx.beginPath(); ctx.moveTo(pts[i].x,pts[i].y); ctx.lineTo(pts[j].x,pts[j].y); ctx.stroke(); }
+    for (let i = 0; i < pts.length; i++) {
+      const a = pts[i];
+      ctx.strokeStyle = fg; ctx.lineWidth = dpr;
+      for (let j = i + 1; j < pts.length; j++) {
+        const b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < D) { ctx.globalAlpha = (1 - d / D) * .22; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
       }
-      const dm = Math.hypot(pts[i].x-mx, pts[i].y-my);
-      if (dm<D*1.6){ ctx.strokeStyle = "#ffd400"; ctx.globalAlpha = (1-dm/(D*1.6))*.8; ctx.lineWidth = 1.5*dpr; ctx.beginPath(); ctx.moveTo(pts[i].x,pts[i].y); ctx.lineTo(mx,my); ctx.stroke(); ctx.strokeStyle = fg; }
+      const dm = Math.hypot(a.x - mx, a.y - my);
+      if (dm < DM) {
+        ctx.strokeStyle = accent; ctx.lineWidth = 1.5 * dpr; ctx.globalAlpha = (1 - dm / DM) * .8;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mx, my); ctx.stroke();
+      }
     }
-    requestAnimationFrame(draw);
-  })();
+    return true; // keep running
+  });
+}
+
+/* ---------- mobile menu ---------- */
+function initMenu() {
+  const nav = document.querySelector("nav.top"), burger = $("burger"), menu = $("menu");
+  const isOpen = () => menu.classList.contains("open");
+  const setMenu = (open, returnFocus = false) => {
+    menu.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    if (!open && returnFocus) burger.focus();
+  };
+  burger.addEventListener("click", () => setMenu(!isOpen()));
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+  addEventListener("keydown", e => { if (e.key === "Escape" && isOpen()) setMenu(false, nav.contains(document.activeElement)); });
+  document.addEventListener("pointerdown", e => { if (isOpen() && !nav.contains(e.target)) setMenu(false); });
+  nav.addEventListener("focusout", e => { if (isOpen() && e.relatedTarget && !nav.contains(e.relatedTarget)) setMenu(false); });
+  matchMedia("(min-width:761px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
+}
+
+/** Run fn once the page has loaded and the main thread is idle. */
+function whenIdle(fn) {
+  const go = () => ("requestIdleCallback" in window ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 200));
+  if (document.readyState === "complete") go(); else addEventListener("load", go, { once: true });
+}
+
+/* ---------- boot ---------- */
+try {
+  Theme.init();
+  initWordmark();
+  initRole();
+  renderContent();
+  initCopy();
+  initScroll();
+  initTilt();
+  initGlow();
+  initMenu();
+  whenIdle(initNetwork); // decorative: start after load so it never competes with first paint
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) Loop.pause(); else Loop.resume();
+    syncHeroTimers();
+  });
+  root.dataset.boot = "ok";
+  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("pre")));
+} catch (err) {
+  // Never leave the page invisible: drop the JS-only hidden states.
+  root.classList.remove("js", "pre");
+  console.error(err);
+}
 })();
-
-/* theme switch */
-$("theme").addEventListener("click", () => {
-  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  r.dataset.theme = dark ? "light" : "dark";
-});
-
-/* mobile menu */
-const burger = $("burger"), menu = $("menu");
-const setMenu = open => {
-  menu.classList.toggle("open", open);
-  burger.setAttribute("aria-expanded", open);
-};
-burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
-menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
-addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
-matchMedia("(min-width:761px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
 </script>
 </body>
 </html>
