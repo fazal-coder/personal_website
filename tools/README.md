@@ -7,8 +7,8 @@ cd tools
 npm install          # once: playwright-core, lighthouse, png-to-ico
 npm run assets       # regenerate assets/og-image.png + favicon.svg/.ico, apple-touch-icon, icon-192/512
 npm run sync         # push CONFIG (in index.html) into the static HTML, <head> URLs, 404, robots, sitemap
-npm run serve        # local server at http://localhost:8080
-node check.mjs       # screenshots + console/no-JS/meta checks into tools/.out (server must be running)
+npm run serve        # GitHub-Pages-style server: http://localhost:8080/personal_website/
+npm run check        # screenshots + console/no-JS/meta/menu/theme checks into tools/.out (starts its own server)
 ```
 
 * **Change the live URL**: edit `CONFIG.siteUrl` in `index.html`, then `npm run sync`.

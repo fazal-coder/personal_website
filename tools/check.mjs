@@ -67,7 +67,7 @@ try {
       role: document.getElementById("roleType").innerText.trim(),
       rvOpacity: [...document.querySelectorAll(".rv")].map(e => getComputedStyle(e).opacity).filter(o => o !== "1").length,
       chips: document.querySelectorAll(".chip").length, rows: document.querySelectorAll(".row").length,
-      mail: document.getElementById("mail").innerText
+      mail: document.getElementById("mail").textContent // innerText is empty for not-yet-rendered content-visibility sections
     }));
     ok("no-JS content visible", s.h1.includes("Fazal") && s.role.length > 10 && s.rvOpacity === 0 && s.chips > 0 && s.rows === 3 && s.mail.includes("@"), JSON.stringify(s));
     await ctx.close();
