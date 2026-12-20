@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fazal-coder.github.io/personal_website/sitemap.xml

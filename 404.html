@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- GitHub Pages serves this file for any missing path, at any depth, so every
+     relative URL resolves from the site root. tools/sync-static.mjs keeps it in sync. -->
+<base href="/personal_website/">
+<title>Page not found – Fazal</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="This page doesn't exist. Head back to Fazal's portfolio.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2340ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a7a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bowlby-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<style>
+@font-face{font-family:"Bowlby One";font-display:swap;src:url(assets/fonts/bowlby-one-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400 600;font-display:swap;src:url(assets/fonts/instrument-sans-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-display:swap;src:url(assets/fonts/instrument-serif-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Space Mono";font-weight:700;font-display:swap;src:url(assets/fonts/space-mono-700-latin.woff2) format("woff2")}
+:root{--bg:#2340ff;--fg:#fffdf2;--accent:#ffd400;--muted:#d8deff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a7a;--muted:#a9b4f5}}
+:root[data-theme="dark"]{--bg:#0f1a7a;--muted:#a9b4f5}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.05rem/1.55 "Instrument Sans",system-ui,sans-serif;display:flex}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6rem;max-width:1400px;margin:0 auto;
+  padding:max(2rem,env(safe-area-inset-top)) clamp(1.25rem,6vw,5rem) max(2rem,env(safe-area-inset-bottom))}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.code{display:flex;margin:0;font-size:clamp(5rem,26vw,16rem);line-height:1;font-weight:400}
+.code span{display:inline-block;width:.8em;text-align:center}
+.h{font-family:"Bowlby One",Impact,sans-serif}
+.o{font-family:"Bowlby One",Impact,sans-serif;color:transparent;-webkit-text-stroke:.025em var(--fg)}
+.b{font-family:"Bowlby One",Impact,sans-serif;background:var(--accent);color:var(--bg)}
+.mono{font-family:"Space Mono",ui-monospace,monospace;font-weight:700;color:var(--accent);margin:0;font-size:clamp(1rem,2.4vw,1.4rem)}
+h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0}
+p{margin:0;color:var(--muted);max-width:44ch;font-size:1.15rem}
+a.home{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--fg);font-weight:600;text-decoration:none;border:2px solid var(--fg);border-radius:999px;padding:.5rem 1.3rem;transition:background .2s,color .2s,border-color .2s}
+a.home:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){a.home{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="code" aria-hidden="true"><span class="h">4</span><span class="b">0</span><span class="o">4</span></div>
+  <p class="mono">Error 404</p>
+  <h1>This page wandered off.</h1>
+  <p>The link may be broken, or the page may have moved. Everything else is right where you left it.</p>
+  <a class="home" href="./"><span aria-hidden="true">←</span> Back to the homepage</a>
+</main>
+</body>
+</html>
