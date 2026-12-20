@@ -1,0 +1,16 @@
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "Dev-only tooling for the portfolio site (not deployed)",
+  "devDependencies": {
+    "lighthouse": "^13.9.1",
+    "playwright-core": "^1.66.1",
+    "png-to-ico": "^3.0.2"
+  },
+  "scripts": {
+    "assets": "node generate-assets.mjs",
+    "sync": "node sync-static.mjs",
+    "serve": "npx --yes serve .. -l 8080"
+  },
+  "private": true
+}

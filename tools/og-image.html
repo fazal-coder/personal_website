@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- 1200x630 link-preview template. Rendered to assets/og-image.png by tools/generate-assets.mjs.
+     Important content stays in the central safe area (approx. 1000x420) so crops on
+     WhatsApp/LinkedIn/X/iMessage never cut the name or title. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Bowlby One";src:url(../assets/fonts/bowlby-one-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400 600;src:url(../assets/fonts/instrument-sans-latin.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(../assets/fonts/instrument-serif-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Space Mono";font-weight:700;src:url(../assets/fonts/space-mono-700-latin.woff2) format("woff2")}
+:root{--bg:#2340ff;--fg:#fffdf2;--accent:#ffd400;--muted:#d8deff}
+*{box-sizing:border-box}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg);color:var(--fg)}
+#net{position:absolute;inset:0}
+.wrap{position:absolute;left:0;right:0;top:40px;height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.wordmark{display:flex;font-size:200px;line-height:1;margin:0 0 34px}
+.ch{display:inline-block;width:.78em;height:1em;line-height:1;text-align:center}
+.v-heavy{font-family:"Bowlby One"}
+.v-serif{font-family:"Instrument Serif";font-style:italic;font-size:1.12em}
+.v-mono{font-family:"Space Mono";font-weight:700}
+.v-outline{font-family:"Bowlby One";color:transparent;-webkit-text-stroke:.03em var(--fg)}
+.v-block{font-family:"Bowlby One";background:var(--accent);color:var(--bg)}
+.role{font-family:"Space Mono";font-weight:700;font-size:36px;color:var(--accent);margin:0 0 14px;letter-spacing:-.01em}
+.tag{font-family:"Instrument Sans";font-weight:600;font-size:31px;margin:0;letter-spacing:-.01em}
+.marquee{position:absolute;left:-40px;right:-40px;top:528px;background:var(--accent);color:var(--bg);transform:rotate(-1.5deg);border-block:4px solid var(--fg);white-space:nowrap;overflow:hidden}
+.marquee span{font-family:"Bowlby One";font-size:30px;padding:12px 26px;display:inline-block}
+.marquee span+span::before{content:"✦";margin-right:52px;font-family:system-ui}
+</style>
+</head>
+<body>
+<svg id="net" width="1200" height="630" aria-hidden="true"></svg>
+<div class="wrap">
+  <h1 class="wordmark"><span class="ch v-block">F</span><span class="ch v-serif">a</span><span class="ch v-mono">z</span><span class="ch v-outline">a</span><span class="ch v-heavy">l</span></h1>
+  <p class="role">Senior Software Engineer &amp; AI Architect</p>
+  <p class="tag">Scalable backends and AI systems that work in production</p>
+</div>
+<div class="marquee" aria-hidden="true"><span>Python</span><span>Django</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Hugging Face</span><span>RAG</span><span>AI/ML</span></div>
+<script>
+// Deterministic "network" background, like the site's canvas (seeded so the PNG is reproducible).
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const pts = Array.from({ length: 46 }, () => ({ x: rnd() * 1200, y: rnd() * 630 }));
+const ns = "http://www.w3.org/2000/svg", svg = document.getElementById("net");
+const add = (tag, attrs) => { const el = document.createElementNS(ns, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); svg.append(el); };
+for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+  const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+  if (d < 170) add("line", { x1: pts[i].x, y1: pts[i].y, x2: pts[j].x, y2: pts[j].y, stroke: "#fffdf2", "stroke-opacity": ((1 - d / 170) * .24).toFixed(3), "stroke-width": 1.5 });
+}
+pts.forEach(p => add("circle", { cx: p.x, cy: p.y, r: 3, fill: "#fffdf2", "fill-opacity": .35 }));
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# dev-only tooling dependencies
+tools/node_modules/
+# local test output
+tools/.out/
